@@ -1,3 +1,4 @@
+
 package com.pinsoul.pinsoul;
 
 import org.springframework.boot.SpringApplication;
